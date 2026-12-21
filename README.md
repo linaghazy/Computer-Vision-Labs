@@ -6,7 +6,6 @@ My CSE381 Computer Vision lab notebooks (Labs 1 to 10), saved from Google Colab.
 |---|---|
 | 1 | `LAB1.ipynb` |
 | 2 | `Lab2.ipynb` |
-| 3 | `Lab3.ipynb` |
 | 4 | `Lab4.ipynb` |
 | 5 | `Lab5.ipynb` |
 | 6 | `Lab6.ipynb` |
